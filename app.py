@@ -60,7 +60,7 @@ Answer:
 {answer}
 """         
             payload = {
-                "model": "stepfun/step-3.5-flash:free",
+                "model": "openrouter/elephant-alpha",
                 "messages": [
                     {
                         "role": "user",
